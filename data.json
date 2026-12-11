@@ -2,25 +2,25 @@
   "version": 1,
   "city": "Екатеринбург",
   "timezone": "Asia/Yekaterinburg",
-  "updated_at": "2026-12-11T19:47:45Z",
+  "updated_at": "2026-12-11T22:28:21Z",
   "source": {
     "name": "Open-Meteo",
     "url": "https://open-meteo.com/",
     "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
   },
   "current": {
-    "time": "2026-12-12T00:45+05:00",
+    "time": "2026-12-12T03:15+05:00",
     "temperature_c": -10.6,
-    "feels_like_c": -14.5,
-    "precipitation_mm": 0.05,
+    "feels_like_c": -14.8,
+    "precipitation_mm": 0.03,
     "weather_code": 71,
-    "wind_ms": 1.0
+    "wind_ms": 1.65
   },
   "today": {
     "date": "2026-12-12",
-    "temperature_min_c": -17.1,
-    "temperature_max_c": -10.5,
-    "precipitation_probability_percent": 55,
+    "temperature_min_c": -17.0,
+    "temperature_max_c": -10.4,
+    "precipitation_probability_percent": 60,
     "sunrise": "2026-12-12T09:25+05:00",
     "sunset": "2026-12-12T16:17+05:00"
   }
